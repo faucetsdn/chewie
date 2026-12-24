@@ -1,2 +1,2 @@
-pylint==4.2.0
+pylint==4.2.1
 pytype==2024.10.11
